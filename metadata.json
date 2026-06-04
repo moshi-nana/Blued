@@ -1,0 +1,10 @@
+{
+  "name": "Remix: bluTracker",
+  "description": "A monthly financial tracking application inspired by blu by BCA, featuring balance overview, transaction history, and AI-powered receipt scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
